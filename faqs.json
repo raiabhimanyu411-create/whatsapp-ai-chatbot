@@ -1,0 +1,43 @@
+[
+  {
+    "question": "What are your opening hours?",
+    "keywords": [
+      "opening hours",
+      "opening time",
+      "closing time",
+      "timing",
+      "hours",
+      "open"
+    ],
+    "answer": "We are open Monday to Friday from 9 AM to 6 PM."
+  },
+  {
+    "question": "Where are you located?",
+    "keywords": [
+      "location",
+      "located",
+      "address",
+      "where are you"
+    ],
+    "answer": "We are located in London. Please contact our team for the full address."
+  },
+  {
+    "question": "Do you provide delivery?",
+    "keywords": [
+      "delivery",
+      "deliver",
+      "shipping"
+    ],
+    "answer": "Yes, we provide delivery. Please contact our team for delivery availability and charges."
+  },
+  {
+    "question": "How can I contact you?",
+    "keywords": [
+      "contact",
+      "phone",
+      "call",
+      "email"
+    ],
+    "answer": "Please contact our team and we will be happy to assist you."
+  }
+]
