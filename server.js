@@ -257,33 +257,90 @@ app.get("/webhook", (req, res) => {
 // =====================================================
 // FIND MATCHING FAQ
 // =====================================================
+function normalizeText(value) {
+  return String(value || "")
+    .normalize("NFKD")
+    .toLowerCase()
+    .replace(/[^\p{L}\p{N}\s]/gu, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function containsPhrase(message, phrase) {
+  if (!message || !phrase) {
+    return false;
+  }
+
+  // Padding with spaces makes this a whole-word/whole-phrase match. For
+  // example, "open" matches "are you open" but not "reopen".
+  return ` ${message} `.includes(` ${phrase} `);
+}
+
+function getKeywordMatchScore(message, keyword) {
+  if (!message || !keyword) {
+    return 0;
+  }
+
+  const keywordWords = keyword.split(" ");
+  const specificity = keywordWords.length * 10 + keyword.length;
+
+  if (message === keyword) {
+    return 600 + specificity;
+  }
+
+  if (containsPhrase(message, keyword)) {
+    return (keywordWords.length > 1 ? 500 : 300) + specificity;
+  }
+
+  // Also match a phrase when its words are separated or written in another
+  // order, e.g. "payment ka number" for the keyword "payment number".
+  const messageWords = new Set(message.split(" "));
+
+  if (
+    keywordWords.length > 1 &&
+    keywordWords.every((word) => messageWords.has(word))
+  ) {
+    // A multi-word meaning is more specific than a broad single word. This
+    // lets "food price mein included" beat the generic keyword "price".
+    return 400 + specificity;
+  }
+
+  return 0;
+}
+
 function findFAQAnswer(message) {
   const faqs = loadFAQs();
 
-  const userMessage = message
-    .toLowerCase()
-    .trim()
-    .replace(/[^\w\s]/g, "");
+  const userMessage = normalizeText(message);
+  let bestMatch = null;
 
   for (const faq of faqs) {
-    const keywords = faq.keywords || [];
+    let score = 0;
+    const question = normalizeText(faq.question);
 
-    for (const keyword of keywords) {
-      if (userMessage.includes(keyword.toLowerCase())) {
-        return faq.answer;
-      }
+    if (userMessage === question) {
+      score = 1000;
+    } else if (containsPhrase(userMessage, question)) {
+      score = 500;
     }
 
-    if (
-      faq.question &&
-      userMessage.includes(
-        faq.question
-          .toLowerCase()
-          .replace(/[^\w\s]/g, "")
-      )
-    ) {
-      return faq.answer;
+    for (const keyword of faq.keywords || []) {
+      const normalizedKeyword = normalizeText(keyword);
+      const keywordScore = getKeywordMatchScore(
+        userMessage,
+        normalizedKeyword
+      );
+
+      score = Math.max(score, keywordScore);
     }
+
+    if (score > 0 && (!bestMatch || score > bestMatch.score)) {
+      bestMatch = { answer: faq.answer, score };
+    }
+  }
+
+  if (bestMatch) {
+    return bestMatch.answer;
   }
 
   return "Sorry, I couldn't understand your question. Please contact our team for assistance.";

@@ -1,43 +1,575 @@
 [
   {
-    "question": "What are your opening hours?",
+    "question": "What is the location of the villa?",
     "keywords": [
-      "opening hours",
-      "opening time",
-      "closing time",
-      "timing",
-      "hours",
-      "open"
-    ],
-    "answer": "We are open Monday to Friday from 9 AM to 6 PM."
-  },
-  {
-    "question": "Where are you located?",
-    "keywords": [
+      "villa location",
       "location",
-      "located",
+      "villa address",
       "address",
-      "where are you"
+      "where is the villa",
+      "how to reach villa",
+      "directions to villa",
+      "villa kahan hai",
+      "villa kidhar hai",
+      "villa ka address",
+      "location link",
+      "irugur"
     ],
-    "answer": "We are located in London. Please contact our team for the full address."
+    "answer": "Our villa is located in Sri Nagar, Mahatma Gnadhi Road, Irugur, Coimbatore, Tamil Nadu.\n\nLocation link:\nhttps://share.google/L5rSFbZBj87zJ6eOI"
   },
   {
-    "question": "Do you provide delivery?",
+    "question": "How many bedrooms are available?",
     "keywords": [
-      "delivery",
-      "deliver",
-      "shipping"
+      "bedrooms",
+      "bedroom",
+      "rooms",
+      "how many rooms",
+      "number of bedrooms",
+      "rooms available",
+      "kitne bedroom",
+      "kitne rooms",
+      "room count",
+      "ac bedrooms"
     ],
-    "answer": "Yes, we provide delivery. Please contact our team for delivery availability and charges."
+    "answer": "The villa has 5 fully furnished bedrooms, all equipped with air conditioning with attached bathrooms."
   },
   {
-    "question": "How can I contact you?",
+    "question": "How many bathrooms are available?",
     "keywords": [
-      "contact",
-      "phone",
-      "call",
-      "email"
+      "bathrooms",
+      "bathroom",
+      "washrooms",
+      "washroom",
+      "number of bathrooms",
+      "kitne bathroom",
+      "kitne washroom"
     ],
-    "answer": "Please contact our team and we will be happy to assist you."
+    "answer": "The villa has 6 bathrooms for guests' convenience."
+  },
+  {
+    "question": "How many guests can stay?",
+    "keywords": [
+      "guest capacity",
+      "guests",
+      "capacity",
+      "maximum guests",
+      "max guests",
+      "how many people",
+      "how many persons",
+      "how many guests",
+      "accommodation capacity",
+      "stay capacity",
+      "kitne guest",
+      "kitne log",
+      "40 guests",
+      "floor mattress",
+      "floor mattresses"
+    ],
+    "answer": "The villa can accommodate up to 40 guests.\n15–20 guests can comfortably stay in the 5 bedrooms.\nAdditional guests can use 10 floor mattresses arranged in the spacious upstairs hall."
+  },
+  {
+    "question": "Is the villa fully private?",
+    "keywords": [
+      "villa fully private",
+      "private",
+      "villa private",
+      "property private",
+      "entire property",
+      "full privacy",
+      "exclusive property",
+      "private for our group",
+      "villa private hai",
+      "poora villa private"
+    ],
+    "answer": "Yes. The villa is completely private, and the entire property is exclusively for your group during your stay."
+  },
+  {
+    "question": "Does the villa have a private swimming pool?",
+    "keywords": [
+      "private swimming pool",
+      "pool",
+      "swimming pool",
+      "private pool",
+      "pool available",
+      "does villa have pool",
+      "pool hai",
+      "swimming pool hai"
+    ],
+    "answer": "Yes! The villa has a private swimming pool located at the backside of the property, exclusively available for your group."
+  },
+  {
+    "question": "Is the pool exclusive to our group?",
+    "keywords": [
+      "pool exclusive",
+      "exclusive pool",
+      "pool private for group",
+      "pool shared",
+      "shared pool",
+      "only our group pool",
+      "pool sirf hamare liye",
+      "pool private hai"
+    ],
+    "answer": "Yes. The swimming pool and all amenities are completely private and available only for your group."
+  },
+  {
+    "question": "Is the pool safe for children?",
+    "keywords": [
+      "pool safe for children",
+      "children pool safety",
+      "child safe pool",
+      "kids pool safety",
+      "pool safe for kids",
+      "kids allowed in pool",
+      "children allowed in pool",
+      "baccho ke liye pool safe"
+    ],
+    "answer": "Yes, the pool is suitable for children. However, children must always be supervised by adults while using the pool."
+  },
+  {
+    "question": "Can I see photos or a video of the villa?",
+    "keywords": [
+      "villa photos",
+      "photos",
+      "photo",
+      "pictures",
+      "picture",
+      "video",
+      "villa photo",
+      "villa pictures",
+      "villa video",
+      "photos and videos",
+      "images of villa",
+      "send photos",
+      "send video",
+      "photo bhejo",
+      "video bhejo",
+      "pics"
+    ],
+    "answer": "Yes, photos and videos are available. Please contact us, and we will share them with you."
+  },
+  {
+    "question": "What is the price for one night?",
+    "keywords": [
+      "price for one night",
+      "price",
+      "rent",
+      "one night price",
+      "per night price",
+      "night price",
+      "villa price",
+      "villa rate",
+      "room tariff",
+      "tariff",
+      "rates",
+      "cost",
+      "charges",
+      "kitna price",
+      "kitna charge",
+      "rent per night"
+    ],
+    "answer": "Our rates start from ₹8,500 per night. Pricing may vary depending on the number of guests and dates."
+  },
+  {
+    "question": "How do I make payment?",
+    "keywords": [
+      "make payment",
+      "payment",
+      "pay",
+      "payment method",
+      "payment options",
+      "how to pay",
+      "gpay",
+      "paytm",
+      "phonepe",
+      "upi payment",
+      "payment number",
+      "payment kaise kare",
+      "pay kaise kare"
+    ],
+    "answer": "Payments can be made through GPay, Paytm, or PhonePe:\n📱 +91 99405 14266\nPlease share the payment confirmation screenshot after completing the transaction."
+  },
+  {
+    "question": "How can I book?",
+    "keywords": [
+      "book villa",
+      "book",
+      "booking",
+      "booking process",
+      "how to book",
+      "confirm booking",
+      "booking confirmation",
+      "advance payment",
+      "booking advance",
+      "reserve villa",
+      "reservation",
+      "villa book kaise kare",
+      "booking kaise kare"
+    ],
+    "answer": "To confirm your booking, kindly make an advance payment of ₹5,000 through GPay/Paytm/PhonePe:\n📱 +91 99405 14266\nAfter payment, please share:\n• Payment confirmation screenshot\n• Valid ID proof of the person checking in"
+  },
+  {
+    "question": "What are the check-in and check-out times?",
+    "keywords": [
+      "check in and check out time",
+      "check in check out",
+      "arrival and departure time",
+      "stay timing",
+      "villa timing",
+      "time",
+      "timing",
+      "timings",
+      "time kya hai"
+    ],
+    "answer": "Check-in: 2:00 PM\nCheck-out: 12:00 PM"
+  },
+  {
+    "question": "What is the check-in time?",
+    "keywords": [
+      "check in time",
+      "checkin",
+      "checkin time",
+      "arrival time",
+      "entry time",
+      "when can we check in",
+      "check in kab hai",
+      "checkin timing"
+    ],
+    "answer": "Check-in: 2:00 PM"
+  },
+  {
+    "question": "What is the check-out time?",
+    "keywords": [
+      "check out time",
+      "checkout",
+      "checkout time",
+      "departure time",
+      "leaving time",
+      "when should we check out",
+      "check out kab hai",
+      "checkout timing"
+    ],
+    "answer": "Check-out: 12:00 PM"
+  },
+  {
+    "question": "Is early check-in or late check-out available?",
+    "keywords": [
+      "early check in",
+      "early checkin",
+      "late check out",
+      "late checkout",
+      "early arrival",
+      "late departure",
+      "check in early",
+      "check out late",
+      "jaldi check in",
+      "late check out available"
+    ],
+    "answer": "Early check-in and late check-out are subject to availability. Additional charges may apply."
+  },
+  {
+    "question": "Is food included with the tariff?",
+    "keywords": [
+      "food included",
+      "food",
+      "food included in tariff",
+      "meals included",
+      "food with room",
+      "tariff includes food",
+      "price includes food",
+      "khana included hai",
+      "food free"
+    ],
+    "answer": "No, food is not included in the tariff."
+  },
+  {
+    "question": "Is breakfast available?",
+    "keywords": [
+      "breakfast available",
+      "breakfast",
+      "breakfast price",
+      "breakfast cost",
+      "breakfast menu",
+      "morning food",
+      "nashta",
+      "breakfast milega"
+    ],
+    "answer": "Yes, breakfast is available at an additional cost of ₹100 per person.\n\nBreakfast Menu Options (kindly select an option):\n• Idly, Vadai & Poori\n• Idly, Vadai & Dosai\n• Idly, Vadai & Uthappam\n• Idly, Vadai & Kichadi\n• Idly, Vadai & Chapathi\n• Idly, Vadai & Pongal\n• Idly, Vadai & Sevai\n• Idly, Vadai & Upma\n• Idly, Vadai & Idiyappam\n• Idly, Vadai & Appam"
+  },
+  {
+    "question": "Can we order lunch and dinner?",
+    "keywords": [
+      "order lunch",
+      "lunch",
+      "dinner",
+      "order dinner",
+      "lunch and dinner",
+      "lunch available",
+      "dinner available",
+      "catering service",
+      "food order",
+      "lunch milega",
+      "dinner milega",
+      "khana order"
+    ],
+    "answer": "Yes. Lunch and dinner can be arranged through our catering service. Orders must be placed at least 4 hours in advance."
+  },
+  {
+    "question": "Can we cook in the kitchen?",
+    "keywords": [
+      "cook in kitchen",
+      "cook",
+      "cooking",
+      "kitchen",
+      "use kitchen",
+      "kitchen facility",
+      "self cooking",
+      "prepare own food",
+      "can we cook",
+      "cooking allowed",
+      "khana bana sakte",
+      "kitchen use kar sakte"
+    ],
+    "answer": "Yes. Guests can use the kitchen facilities to prepare their own food."
+  },
+  {
+    "question": "Is BBQ available?",
+    "keywords": [
+      "bbq available",
+      "bbq",
+      "barbecue",
+      "barbeque",
+      "grill facility"
+    ],
+    "answer": "No, BBQ facilities are not available."
+  },
+  {
+    "question": "Is campfire available?",
+    "keywords": [
+      "campfire available",
+      "campfire",
+      "bonfire",
+      "fire pit"
+    ],
+    "answer": "No, campfire facilities are not available."
+  },
+  {
+    "question": "What amenities are available?",
+    "keywords": [
+      "amenities available",
+      "facilities",
+      "facility",
+      "amenities",
+      "villa facilities",
+      "facilities available",
+      "what is included",
+      "features of villa",
+      "villa mein kya hai",
+      "kya facilities hai"
+    ],
+    "answer": "Our villa offers:\n✅ Private swimming pool\n✅ Air-conditioned bedrooms\n✅ Complimentary Wi-Fi\n✅ Fully equipped kitchen\n✅ Washing machine facility\n✅ Towels and basic toiletries\n✅ Parking facility\n✅ Spacious living area with 86-inch TV\n✅ Patio area with a traditional swing\n✅ Indoor and outdoor relaxation spaces"
+  },
+  {
+    "question": "Is Wi-Fi available?",
+    "keywords": [
+      "wifi available",
+      "internet",
+      "wi fi available",
+      "wifi",
+      "wi fi",
+      "internet available",
+      "internet facility",
+      "free wifi"
+    ],
+    "answer": "Yes, complimentary Wi-Fi is available throughout the villa."
+  },
+  {
+    "question": "Is parking available?",
+    "keywords": [
+      "parking available",
+      "parking",
+      "car parking",
+      "vehicle parking",
+      "how many cars",
+      "3 cars parking",
+      "parking facility",
+      "gaadi parking"
+    ],
+    "answer": "Yes.\nUp to 3 cars can be parked inside the property.\nAdditional parking is available nearby at no extra charge."
+  },
+  {
+    "question": "Is there a washing machine?",
+    "keywords": [
+      "washing machine",
+      "laundry facility",
+      "wash clothes",
+      "clothes washing"
+    ],
+    "answer": "Yes, a washing machine facility is available."
+  },
+  {
+    "question": "Do you provide towels and toiletries?",
+    "keywords": [
+      "towels and toiletries",
+      "towels",
+      "towel",
+      "toiletries",
+      "basic toiletries",
+      "soap provided",
+      "bath essentials"
+    ],
+    "answer": "Yes, fresh towels and basic toiletries are provided."
+  },
+  {
+    "question": "What places can we visit in and around Coimbatore?",
+    "keywords": [
+      "places to visit",
+      "nearby",
+      "attractions",
+      "nearby places",
+      "nearby attractions",
+      "tourist places",
+      "sightseeing",
+      "things to do in coimbatore",
+      "temples nearby",
+      "theme parks",
+      "shopping malls",
+      "museums",
+      "waterfalls",
+      "dams",
+      "parks and gardens",
+      "ghumne ki jagah",
+      "aas paas places"
+    ],
+    "answer": "Places to Visit in & Around Coimbatore 🌟\n\n⛩️ Temples\n• Perur Patteeswarar Temple\n• Eachanari Vinayagar Temple\n• Marudhamalai Temple\n• Isha Yoga Center & Adiyogi\n• Velliangiri Hill Temple\n• Masaniamman Temple\n• Then Tirupathi Temple\n• Sree Ayyappan Temple\n• Puliakulam Vinayagar Temple\n• Anubhavi Subramaniyan Temple\n\n🎢 Theme Parks\n• Black Thunder\n• Kovai Kondattam\n• Maharaja Theme Park\n\n🛍️ Shopping Malls\n• Brookefields Mall\n• Fun Republic Mall\n• Prozone Mall\n\n🏛️ Museums\n• Gedee Car Museum\n• Gass Forest Museum\n\n💦 Waterfalls & Dams\n• Kovai Kuttralam\n• Vydehi Falls\n• Monkey Falls\n• Kodiveri Dam\n• Aliyar Dam\n• Malampuzha Dam\n• Topslip\n\n🌳 Parks & Gardens\n• V.O.C Park & Zoo\n• Nehru Park\n• TNAU Botanical Garden (Rose Garden)"
+  },
+  {
+    "question": "Are unmarried couples allowed?",
+    "keywords": [
+      "unmarried couples allowed",
+      "couple",
+      "couples",
+      "unmarried couple",
+      "couples allowed",
+      "couple friendly",
+      "couple stay",
+      "boyfriend girlfriend",
+      "unmarried allowed",
+      "couple allowed hai"
+    ],
+    "answer": "No. We are not a couple-friendly property."
+  },
+  {
+    "question": "Are bachelor or bachelorette parties allowed?",
+    "keywords": [
+      "bachelor party allowed",
+      "bachelor",
+      "bachelorette",
+      "bachelorette party allowed",
+      "bachelor party",
+      "bachelorette party",
+      "stag party",
+      "hen party",
+      "boys party",
+      "girls party"
+    ],
+    "answer": "No. Bachelor and bachelorette parties are not allowed unless approved by the host in advance."
+  },
+  {
+    "question": "What are the house rules?",
+    "keywords": [
+      "house rules",
+      "rules",
+      "smoking",
+      "drinking",
+      "alcohol",
+      "villa rules",
+      "guest rules",
+      "quiet hours",
+      "loud music allowed",
+      "smoking allowed",
+      "drinking allowed",
+      "alcohol allowed",
+      "unregistered guests",
+      "cleaning charge",
+      "property damage",
+      "rules kya hai"
+    ],
+    "answer": "To ensure a comfortable stay for everyone:\n\n• Quiet hours are from 10:00 PM to 6:00 AM.\n• Pool usage and loud music are not allowed during quiet hours.\n• Smoking and drinking are not permitted unless approved by the host.\n• Unregistered guests are not allowed without prior approval.\n• Unmarried couples are not permitted.\n• Bachelor/bachelorette parties require prior approval.\n• Guests must maintain cleanliness and take care of the property.\n• A ₹2,000 cleaning charge applies for excessive mess, leftover bottles, vomit, or additional cleaning requirements.\n• Children must always be supervised near the pool.\n• Any property damage will be charged accordingly.\n• Guests must respect neighbors and maintain a peaceful environment."
+  },
+  {
+    "question": "What is the cancellation policy?",
+    "keywords": [
+      "cancellation policy",
+      "cancel",
+      "cancellation",
+      "refund",
+      "refundable",
+      "advance payment refundable",
+      "advance refund",
+      "cancel booking",
+      "booking cancellation",
+      "cancellation charges",
+      "refund policy",
+      "booking refund",
+      "is advance refundable",
+      "money refund",
+      "cancel kaise kare",
+      "refund milega"
+    ],
+    "answer": "If cancelled more than 10 days before arrival, 50% of the booking amount will be refunded.\nCancellations within 10 days of arrival are non-refundable."
+  },
+  {
+    "question": "How far is Coimbatore International Airport?",
+    "keywords": [
+      "airport distance",
+      "airport",
+      "distance from airport",
+      "coimbatore airport",
+      "international airport",
+      "airport to villa",
+      "villa to airport",
+      "airport kitna door"
+    ],
+    "answer": "Coimbatore International Airport\nApproximately 10 km\nAround 15–20 minutes by car"
+  },
+  {
+    "question": "How far is Coimbatore Central Railway Station?",
+    "keywords": [
+      "railway station distance",
+      "station",
+      "railway",
+      "distance from railway station",
+      "coimbatore railway station",
+      "central railway station",
+      "station to villa",
+      "villa to station",
+      "railway station kitna door"
+    ],
+    "answer": "Coimbatore Central Railway Station\nApproximately 13 km\nAround 25–30 minutes by car"
+  },
+  {
+    "question": "How far is Isha Yoga Center or Adiyogi?",
+    "keywords": [
+      "isha yoga center distance",
+      "isha",
+      "adiyogi",
+      "adiyogi distance",
+      "distance from isha",
+      "isha to villa",
+      "villa to isha",
+      "adiyogi kitna door",
+      "isha kitna door"
+    ],
+    "answer": "Isha Yoga Center (Adiyogi)\nApproximately 40 km\nAround 1–1.5 hours by car"
+  },
+  {
+    "question": "What are the distances from the villa to the airport, railway station, and attractions?",
+    "keywords": [
+      "distances from villa",
+      "airport railway station attractions distance",
+      "distance details",
+      "travel distances"
+    ],
+    "answer": "✈️ Coimbatore International Airport\nApproximately 10 km\nAround 15–20 minutes by car\n\n🚆 Coimbatore Central Railway Station\nApproximately 13 km\nAround 25–30 minutes by car\n\n🧘 Isha Yoga Center (Adiyogi)\nApproximately 40 km\nAround 1–1.5 hours by car"
   }
 ]
