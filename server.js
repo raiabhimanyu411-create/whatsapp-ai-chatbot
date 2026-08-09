@@ -334,6 +334,10 @@ function findFAQAnswer(message) {
       score = Math.max(score, keywordScore);
     }
 
+    if (score > 0) {
+      score += Number(faq.priority) || 0;
+    }
+
     if (score > 0 && (!bestMatch || score > bestMatch.score)) {
       bestMatch = { answer: faq.answer, score };
     }

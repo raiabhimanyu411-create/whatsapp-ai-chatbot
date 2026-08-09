@@ -1,5 +1,25 @@
 [
   {
+    "question": "Hello",
+    "priority": -300,
+    "keywords": [
+      "hi",
+      "hii",
+      "hiii",
+      "hello",
+      "hello there",
+      "hey",
+      "hey there",
+      "good morning",
+      "good afternoon",
+      "good evening",
+      "greetings",
+      "namaste",
+      "vanakkam"
+    ],
+    "answer": "Hello! 👋 Welcome to Premium Villa with Private Pool.\n\nHow can we help you today? You can ask us about:\n• Villa location\n• Price and booking\n• Check-in and check-out timings\n• Rooms and guest capacity\n• Private swimming pool\n• Food and amenities\n• House rules and cancellation policy\n• Nearby attractions and distances"
+  },
+  {
     "question": "What is the location of the villa?",
     "keywords": [
       "villa location",
